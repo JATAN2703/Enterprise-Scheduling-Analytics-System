@@ -1,0 +1,13 @@
+create calendar --name TestCal --timezone America/New_York
+use calendar --name TestCal
+create event "Valid Event" from 2025-01-15T10:00 to 2025-01-15T11:00
+show calendar dashboard from 2025-01-01 to 2025-01-31
+show calendar dashboard
+show calendar dashboard from 2025-01-01
+show calendar dashboard from 2025-01-01 to
+show calendar notdashboard
+create calendar --name BadCal --timezone Mars/Crater
+use calendar --name NonExistentCal
+edit event unknown_property "Team Meeting" from 2025-11-01T10:00 with Value
+export cal dummy.txt
+exit

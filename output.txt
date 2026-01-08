@@ -1,0 +1,83 @@
+Calendar 'TestCal' created.
+Now using calendar: TestCal
+Event created successfully.
+Event created successfully.
+Event created successfully.
+Event created successfully.
+Dashboard for 2025-01-01 to 2025-01-31
+
+
+Total events: 4
+Events by subject:
+  Standup: 1
+  Team Meeting: 1
+  Review: 1
+  Lunch: 1
+Events by weekday:
+  MONDAY: 2
+  TUESDAY: 1
+  WEDNESDAY: 1
+  THURSDAY: 0
+  FRIDAY: 0
+  SATURDAY: 0
+  SUNDAY: 0
+Events by week:
+  2025-W02: 4
+Events by month:
+  2025-01: 4
+Average events per day: 0.13
+Busiest day: 2025-01-06 (2 events)
+Least busy day: 2025-01-08 (1 events)
+Online: 0.0%, Physical: 100.0%
+Dashboard for 2025-01-06 to 2025-01-06
+
+
+Total events: 2
+Events by subject:
+  Standup: 1
+  Team Meeting: 1
+Events by weekday:
+  MONDAY: 2
+  TUESDAY: 0
+  WEDNESDAY: 0
+  THURSDAY: 0
+  FRIDAY: 0
+  SATURDAY: 0
+  SUNDAY: 0
+Events by week:
+  2025-W02: 2
+Events by month:
+  2025-01: 2
+Average events per day: 2.00
+Busiest day: 2025-01-06 (2 events)
+Least busy day: 2025-01-06 (2 events)
+Online: 0.0%, Physical: 100.0%
+Calendar 'Work' created.
+Now using calendar: Work
+Event created successfully.
+Event created successfully.
+Dashboard for 2025-02-01 to 2025-02-28
+
+
+Total events: 2
+Events by subject:
+  Project Kickoff: 1
+  Sprint Planning: 1
+Events by weekday:
+  MONDAY: 2
+  TUESDAY: 0
+  WEDNESDAY: 0
+  THURSDAY: 0
+  FRIDAY: 0
+  SATURDAY: 0
+  SUNDAY: 0
+Events by week:
+  2025-W07: 1
+  2025-W08: 1
+Events by month:
+  2025-02: 2
+Average events per day: 0.07
+Busiest day: 2025-02-10 (1 events)
+Least busy day: 2025-02-10 (1 events)
+Online: 0.0%, Physical: 100.0%
+Exiting calendar app.

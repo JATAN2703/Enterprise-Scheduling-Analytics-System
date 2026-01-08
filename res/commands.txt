@@ -1,0 +1,14 @@
+create calendar --name TestCal --timezone America/New_York
+use calendar --name TestCal
+create event "Team Meeting" from 2025-01-06T09:00 to 2025-01-06T10:00
+create event "Standup" from 2025-01-06T11:00 to 2025-01-06T11:30
+create event "Lunch" from 2025-01-07T12:00 to 2025-01-07T13:00
+create event "Review" from 2025-01-08T14:00 to 2025-01-08T15:00
+show calendar dashboard from 2025-01-01 to 2025-01-31
+show calendar dashboard from 2025-01-06 to 2025-01-06
+create calendar --name Work --timezone America/Los_Angeles
+use calendar --name Work
+create event "Project Kickoff" from 2025-02-10T10:00 to 2025-02-10T11:00
+create event "Sprint Planning" from 2025-02-17T09:00 to 2025-02-17T10:00
+show calendar dashboard from 2025-02-01 to 2025-02-28
+exit

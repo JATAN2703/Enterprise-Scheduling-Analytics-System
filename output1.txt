@@ -1,0 +1,35 @@
+Calendar 'TestCal' created.
+Now using calendar: TestCal
+Event created successfully.
+Dashboard for 2025-01-01 to 2025-01-31
+
+
+Total events: 1
+Events by subject:
+  Valid Event: 1
+Events by weekday:
+  MONDAY: 0
+  TUESDAY: 0
+  WEDNESDAY: 1
+  THURSDAY: 0
+  FRIDAY: 0
+  SATURDAY: 0
+  SUNDAY: 0
+Events by week:
+  2025-W03: 1
+Events by month:
+  2025-01: 1
+Average events per day: 0.03
+Busiest day: 2025-01-15 (1 events)
+Least busy day: 2025-01-15 (1 events)
+Online: 0.0%, Physical: 100.0%
+Error: Expected 'from'.
+Error: Expected 'to'.
+Error: Invalid date format. Expected YYYY-MM-DD
+Error: Unknown command 'calendar'
+Error: Invalid or unsupported timezone: Mars/Crater
+Error: No calendar found with name: NonExistentCal
+Error: Invalid property: unknown_property
+Error: Unknown command '"Team'
+Error: Invalid file name. Must end with .csv or .ical
+Exiting calendar app.
